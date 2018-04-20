@@ -1,5 +1,6 @@
 # Page01
-'''
+コードテスト
+```
 var obj = [];
 $(function(){
     obj.init();
@@ -9,4 +10,6 @@ obj = [
         console.log("onload");
     }
 ]
-'''
+```
+テキストてすと  
+改行
